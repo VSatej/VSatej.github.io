@@ -5,9 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d81ea47e-846e-4e21-9f11-e4d4127133e5" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/app/blog/posts/attacks-on-microcontroller.mdx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/blog/posts/vfm.mdx" beforeDir="false" afterPath="$PROJECT_DIR$/app/blog/posts/vfm.mdx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/blog/posts/attacks-on-microcontroller.mdx" beforeDir="false" afterPath="$PROJECT_DIR$/app/blog/posts/attacks-on-microcontroller.mdx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/blog/posts/gem5.mdx" beforeDir="false" afterPath="$PROJECT_DIR$/app/blog/gem5.mdx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/page.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -71,6 +72,9 @@
       <recent name="$PROJECT_DIR$/app/components" />
       <recent name="$PROJECT_DIR$/app" />
     </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/app/blog" />
+    </key>
   </component>
   <component name="RunManager" selected="npm.Next.js: server-side">
     <configuration name="Next.js: debug client-side" type="JavascriptDebugType" uri="http://localhost:3000/">
@@ -105,7 +109,8 @@
       <workItem from="1793698551263" duration="6000" />
       <workItem from="1793826707031" duration="648000" />
       <workItem from="1794744568316" duration="8529000" />
-      <workItem from="1795182043478" duration="987000" />
+      <workItem from="1795182043478" duration="2634000" />
+      <workItem from="1796123522942" duration="768000" />
     </task>
     <servers />
   </component>
